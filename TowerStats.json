@@ -38,6 +38,54 @@
             }
         ]
     },
+	"Sub-Zero Freddy": {
+        "Type": "Pierce Slow + Passive",
+        "Image": "rbxassetid://135637308551826",
+        "Rarity": "Secret",
+        "PlacePrice": 450,
+        "Offset": 0.25,
+        "Max": 4,
+        "Passive": {"Name": "GET OVER HERE!!!!!", "Description": "Enemies hit by attacks are slowed by 40%."},
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 20,
+                "Damage": 400,
+                "Cooldown": 1.2,
+                "Slow": 0.60,
+                "SlowTime": 1
+            },
+            {
+                "Price": 500,
+                "Range": 22,
+                "Damage": 500,
+                "Cooldown": 1.1,
+                "Slow": 0.60,
+                "SlowTime": 1
+            },
+            {
+                "Price": 600,
+                "Range": 24,
+                "Damage": 600,
+                "Cooldown": 1,
+                "Slow": 0.60,
+                "SlowTime": 1
+            },
+            {
+                "Price": 800,
+                "Range": 25,
+                "Damage": 700,
+                "Cooldown": 1,
+                "Slow": 0.60,
+                "SlowTime": 1
+            }
+        ]
+    },
     "Chica": {
         "Type": "Explosion",
         "Image": "rbxassetid://16620303027",
